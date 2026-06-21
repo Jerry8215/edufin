@@ -1,0 +1,10 @@
+# EduFin · Apache
+DirectoryIndex index.php
+
+# Evitar listado de directorios
+Options -Indexes
+
+# Proteger archivos sensibles
+<FilesMatch "\.(sql|md)$">
+    Require all denied
+</FilesMatch>
